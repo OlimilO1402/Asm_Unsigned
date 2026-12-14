@@ -1,4 +1,5 @@
 @echo off
+if not exist C:\MASM\Projects\UnsignedOps\ md C:\MASM\Projects\UnsignedOps\
 if exist C:\MASM\Projects\UnsignedOps\UnsignedOps.obj del C:\MASM\Projects\UnsignedOps\UnsignedOps.obj
 if exist C:\MASM\Projects\UnsignedOps\UnsignedOps.dll del C:\MASM\Projects\UnsignedOps\UnsignedOps.dll
 copy "\\SOLS_DS\Daten\GitHubRepos\VB\Asm_Unsigned\UnsignedOpsDll\UnsignedOps.asm" "C:\MASM\Projects\UnsignedOps\UnsignedOps.asm"
